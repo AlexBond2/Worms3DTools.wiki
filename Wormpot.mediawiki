@@ -5,278 +5,225 @@ For activate New Weapons Use combinations:
 
 {| 
 |- 
-|  | 
+|| 
 '''''COMBINATION''''' 
-
-|   | 
+|| 
 '''''RESULT''''' 
-
 |- 
-|  | 
-[[Image:Wormpot063.jpg|Image:wormpot063.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot065.jpg|Image:wormpot065.jpg]] 
-
-|   | 
-[[Image:Wormpot066.jpg|Image:wormpot066.jpg]]&nbsp;&nbsp; Earthquake Mode 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158336-23ef6046-161f-4b86-bed2-44d7787801fa.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158333-63d2dded-93c8-4475-989e-8a617f0825cc.jpg]] 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158331-9ffd9141-6433-4ca0-9c7f-98ca750421d2.jpg]] 
+<br/>Earthquake Mode 
 |- 
-|   | 
-[[Image:Wormpot067.jpg|Image:wormpot067.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot068.jpg|Image:wormpot068.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158330-66fa8c47-426e-4ee0-a9c4-c1751646a8ab.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158329-286b2214-0f77-4e81-b39b-5ad77eee3644.jpg]] 
+|| 
 Drakula Mode 
-
 |- 
-|   | 
-[[Image:Wormpot069.jpg|Image:wormpot069.jpg]] 
-
-|   | 
-[[Image:Wormpot070.jpg|Image:wormpot070.jpg]] 
-
-Bazooka&nbsp; X&nbsp; 5 
-
-ShotGun&nbsp; X&nbsp; 4 
-
-Laser Sight Uzi 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158327-a2002423-9807-4510-bb94-25f86e5d4300.jpg]] 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158324-882bbb31-c749-4214-b3cf-26fbac561919.jpg]] 
+<br/>Bazooka X 5 <br/>
+ShotGun X 4 <br/>
+Laser Sight Uzi
 |- 
-|   | 
-[[Image:Wormpot071.jpg|Image:wormpot071.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot072.jpg|Image:wormpot072.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158322-b338c77c-6e14-42b2-b0aa-d109c07dfa66.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158318-c0414fa2-fa1a-4a09-853e-6158b307f05f.jpg]] 
+|| 
 Laser (Blowpipe) 
+|- 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158327-a2002423-9807-4510-bb94-25f86e5d4300.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158322-b338c77c-6e14-42b2-b0aa-d109c07dfa66.jpg]] 
+||
+Mega Cluster Mine (Cluster Grenade) <br/>
+Magic Bullet (Homing Missile)<br/>
+Impulse Stike (Gas Canister) 
 
 |- 
-|   | 
-[[Image:Wormpot069.jpg|Image:wormpot069.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot071.jpg|Image:wormpot071.jpg]] 
-
-|   | 
-Mega Cluster Mine (Cluster Grenade) 
-
-Magic Bullet (Homing Missile)
-<br> Impulse Stike (Gas Canister) 
-
-|- 
-|   | 
-[[Image:Wormpot073.jpg|Image:wormpot073.jpg]] 
-
-|   | 
-Zoom Camera 
-
-Petrol&nbsp; X&nbsp; 5 
-
-Grenade&nbsp; X&nbsp; 5 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158316-b947f927-7968-489e-a92f-6e773f5d4d9d.jpg]] 
+|| 
+Zoom Camera <br/>
+Petrol X 5 <br/>
+Grenade X 5 <br/>
 Super Baseball (Banana Bomb) 
-
 |- 
-|   | 
-[[Image:Wormpot074.jpg|Image:wormpot074.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158314-668fc37a-d408-4853-b5d7-d8cf8ae71a6c.jpg]] 
+|| 
 Mega Prod (Prod 10) 
-
 |- 
-|   | 
-[[Image:Wormpot073.jpg|Image:wormpot073.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot074.jpg|Image:wormpot074.jpg]] 
-
-|   | 
-Super Jar (Cluster Grenade) 
-
-Cannonball (Holy Hand Grenade) 
-
-Fire PetrolBomb 
-
-Extra Strikes: 
-
-Napalm &#124; Mine&nbsp;&nbsp; &#124;&nbsp;&nbsp; Canonball
-<br> Sheep&nbsp;&nbsp; &#124;&nbsp;&nbsp;  Super Baseball
-<br> Dynamite&nbsp;&nbsp; &#124;&nbsp;&nbsp;  Petrol
-<br> 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158316-b947f927-7968-489e-a92f-6e773f5d4d9d.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158314-668fc37a-d408-4853-b5d7-d8cf8ae71a6c.jpg]] 
+|| 
+Super Jar (Cluster Grenade) <br/>
+Cannonball (Holy Hand Grenade) <br/>
+Fire PetrolBomb <br/>
+Extra Strikes: <br/>
+Napalm &#124; Mine &#124; Canonball<br/>
+Sheep &#124; Super Baseball<br/>
+Dynamite &#124; Petrol<br/>
 |- 
-|   | 
-[[Image:Wormpot075.jpg|Image:wormpot075.jpg]] 
-
-|   | 
-Minomet (Bazooka) 
-
-Cluster Bomb&nbsp; X &nbsp;16 
-
-Mortar&nbsp; X&nbsp; 10 
-
-Airstrike&nbsp; X&nbsp; 10 
-
-Banana Bomb&nbsp; X&nbsp; 5 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158312-c810c581-c18b-4f57-a26a-c86596db5bbe.jpg]] 
+|| 
+Minomet (Bazooka) <br/>
+Cluster Bomb X 16 <br/>
+Mortar X 10 <br/>
+Airstrike X 10 <br/>
+Banana Bomb X 5 
 |- 
-|   | 
-[[Image:Wormpot075.jpg|Image:wormpot075.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot076.jpg|Image:wormpot076.jpg]] 
-
-|   | 
-Super Banana Bomb (Cluster Grenade)
- 
-
-Mega Grenade (Grenade) 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158312-c810c581-c18b-4f57-a26a-c86596db5bbe.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158310-b9614b78-66d9-4f3c-adab-84300998003a.jpg]] 
+|| 
+Super Banana Bomb (Cluster Grenade)<br/>
+Mega Grenade (Grenade) <br/>
 Cluster Sticky Bomb (Gas Canister)
-<br> 
-
 |- 
-|   | 
-[[Image:Wormpot077.jpg|Image:wormpot077.jpg]] 
-
-|   | 
-BazookaSheep (Bazooka) 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158304-2753cbd1-614a-4a88-bebd-0e7ae09aac66.jpg]] 
+|| 
+BazookaSheep (Bazooka) <br/>
 Pigeon Bomb (Banana Bomb) 
-
 |- 
-|   | 
-[[Image:Wormpot077.jpg|Image:wormpot077.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot078.jpg|Image:wormpot078.jpg]] 
-
-|   | 
-Sheep Strike 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158304-2753cbd1-614a-4a88-bebd-0e7ae09aac66.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158302-897d4f11-017c-4f1c-8033-3e5025077c2e.jpg]] 
+|| 
+Sheep Strike <br/>
 (Airstrike) 
-
 |- 
-|   | 
-[[Image:Wormpot077.jpg|Image:wormpot077.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot078.jpg|Image:wormpot078.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot065.jpg|Image:wormpot065.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158304-2753cbd1-614a-4a88-bebd-0e7ae09aac66.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158302-897d4f11-017c-4f1c-8033-3e5025077c2e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158333-63d2dded-93c8-4475-989e-8a617f0825cc.jpg]] 
+|| 
 Donkey Day 
-
 |- 
-|   | 
-[[Image:Wormpot079.jpg|Image:wormpot079.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot074.jpg|Image:wormpot074.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158300-e7c89862-2800-4588-83d7-6253e8aa97b1.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158314-668fc37a-d408-4853-b5d7-d8cf8ae71a6c.jpg]] 
+|| 
 Speed Weapons 
-
 |- 
-|   | 
-[[Image:Wormpot079.jpg|Image:wormpot079.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot080.jpg|Image:wormpot080.jpg]] 
-
-|   | 
-Repeating Strike: 
-
-Cluster&nbsp;&nbsp; &#124;&nbsp; Holy&nbsp; &#124;&nbsp;&nbsp; Banana
-<br> Mine&nbsp; &#124;&nbsp;&nbsp; Dynamite &nbsp;    &#124;&nbsp;&nbsp; Sheep
-<br> Petrol 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158300-e7c89862-2800-4588-83d7-6253e8aa97b1.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158298-50dd2cc9-adbc-4405-8e6f-79af59c8d3dc.jpg]] 
+|| 
+Repeating Strike: <br/>
+Cluster &#124; Holy &#124; Banana<br/>
+Mine &#124; Dynamite  &#124; Sheep<br/>
+Petrol 
 |- 
-|   | 
-[[Image:Wormpot081.jpg|Image:wormpot081.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158295-8c6aeeac-aac8-46c1-afa5-b53df88dfd1b.jpg]] 
+|| 
 Regeneration Mode 
-
 |- 
-|   | 
-[[Image:Wormpot063.jpg|Image:wormpot063.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158336-23ef6046-161f-4b86-bed2-44d7787801fa.jpg]] 
+|| 
 Worm DeathBoom 
-
 |- 
-|   | 
-[[Image:Wormpot063.jpg|Image:wormpot063.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot082.jpg|Image:wormpot082.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158336-23ef6046-161f-4b86-bed2-44d7787801fa.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158294-4b7d0771-333b-462d-a629-22c590cc8bde.jpg]] 
+|| 
 GravityX10 
-
 |- 
-|   | 
-[[Image:Wormpot083.jpg|Image:wormpot083.jpg]] 
-
-|   | 
-Latent Weapons 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158293-e063568a-b575-431a-a9b7-e813fc12c833.jpg]] 
+|| 
+Latent Weapons <br/>
 (SuperSheep Count)
-<br> 
-
 |- 
-|   | 
-[[Image:Wormpot083.jpg|Image:wormpot083.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot084.jpg|Image:wormpot084.jpg]]&nbsp; 
-
-|   | 
-Full Weapons 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158293-e063568a-b575-431a-a9b7-e813fc12c833.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158289-a54b8d71-6072-4773-bb0c-b1d64d04917c.jpg]] 
+|| 
+Full Weapons <br/>
 (SuperSheep Count)
-<br> 
-
 |- 
-|   | 
-[[Image:Wormpot083.jpg|Image:wormpot083.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot077.jpg|Image:wormpot077.jpg]] 
-
-|   | 
-Donkey Mode 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158293-e063568a-b575-431a-a9b7-e813fc12c833.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158304-2753cbd1-614a-4a88-bebd-0e7ae09aac66.jpg]] 
+|| 
+Donkey Mode <br/>
 (SuperSheep Count)
-<br> 
-
 |- 
-|   | 
-[[Image:Wormpot082.jpg|Image:wormpot082.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158294-4b7d0771-333b-462d-a629-22c590cc8bde.jpg]] 
+|| 
 Unlimited Rope Bazooka (Dynamite) 
-
 |- 
-|   | 
-[[Image:Wormpot085.jpg|Image:wormpot085.jpg]] 
-
-|   | 
-Unlimited Rope 
-
-Zoom Rope Mode 
-
-Super Speed Worm (SkipGo 10) 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158287-779b45d8-e312-48ba-ada4-ba1adf0d34f2.jpg]] 
+|| 
+Unlimited Rope <br/>
+Zoom Rope Mode <br/>
+Super Speed Worm (SkipGo 10) <br/>
 Super JetPack 
-
 |- 
-|   | 
-[[Image:Wormpot085.jpg|Image:wormpot085.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot086.gif|Image:wormpot086.gif]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158287-779b45d8-e312-48ba-ada4-ba1adf0d34f2.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158343-a1bddf66-3ed9-4151-bf16-cc6ef5409327.gif]] 
+|| 
 Super Length Rope 
-
 |- 
-|   | 
-[[Image:Wormpot085.jpg|Image:wormpot085.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot087.jpg|Image:wormpot087.jpg]] 
-
-|   | 
-[[Image:Wormpot088.jpg|Image:wormpot088.jpg]] 
-
-Super Speed Rope 
-
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158287-779b45d8-e312-48ba-ada4-ba1adf0d34f2.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158341-1ebf9a47-c94d-4b53-9653-a7957c3f3a22.jpg]] 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158339-208b3827-bb6f-4677-9266-9d830abe2fb2.jpg]] 
+<br/>Super Speed Rope 
 |- 
-|   | 
-[[Image:Wormpot085.jpg|Image:wormpot085.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot086.gif|Image:wormpot086.gif]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot087.jpg|Image:wormpot087.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158287-779b45d8-e312-48ba-ada4-ba1adf0d34f2.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158343-a1bddf66-3ed9-4151-bf16-cc6ef5409327.gif]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158341-1ebf9a47-c94d-4b53-9653-a7957c3f3a22.jpg]] 
+|| 
 Super Ninja Rope 
-
 |- 
-|   | 
-[[Image:Wormpot089.jpg|Image:wormpot089.jpg]][[Image:Wormpot064.jpg|Image:wormpot064.jpg]][[Image:Wormpot068.jpg|Image:wormpot068.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158337-0c9a9dc7-42f0-483f-abcd-62f4d8502c95.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158334-a11cbd79-1790-4baf-8523-fc0bd0deb48e.jpg]]
+[[https://user-images.githubusercontent.com/84795093/225158329-286b2214-0f77-4e81-b39b-5ad77eee3644.jpg]] 
+|| 
 No «Q» mode 
-
 |- 
-|   | 
-[[Image:Wormpot084.jpg|Image:wormpot084.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158289-a54b8d71-6072-4773-bb0c-b1d64d04917c.jpg]] 
+|| 
 Unlimited time 
-
 |- 
-|   | 
-[[Image:Wormpot087.jpg|Image:wormpot087.jpg]] 
-
-|   | 
+|| 
+[[https://user-images.githubusercontent.com/84795093/225158341-1ebf9a47-c94d-4b53-9653-a7957c3f3a22.jpg]] 
+|| 
 Smoke Bomb (Gas Canister 3) 
-
 |}
