@@ -1,0 +1,16 @@
+===  Worms3DTools is tools pack for moding Worms3D games. ===
+
+Here you will learn much that will help you, to mod game, make maps and more.
+
+*[[Bug-a-pedia|Bug-a-pedia]] 
+*[[Wormpot|Wormpot]] 
+*[[Editors|Editors]] 
+*[[Tutorial 1|W3DEditor v2.2 - Tutorial 1]] 
+*[[Tutorial 2|W3DEditor v2.2 - Tutorial 2]] 
+
+*[[Tweaks|Tweaks]]
+*[[Wormapedia|Wormapedia]]
+*[[Weapons|Weapons]]
+*[[Making own map|Making own map]]
+*[[Change gameplay|Change gameplay]]
+*[[FAQ about Map Editor|FAQ about Map Editor]]
