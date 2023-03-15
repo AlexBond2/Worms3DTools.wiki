@@ -217,3 +217,38 @@ This not a perfect Tube, but it's the most similar to the original you can make.
 
 ![Imp040](https://user-images.githubusercontent.com/84795093/225190547-c2a64a49-62e3-4fb2-9903-74a1630eefeb.gif)
 
+## Step 5 - Helix
+
+As you can see, the Helix has a strange shape after Apoxelation.
+
+![Imp042](https://user-images.githubusercontent.com/84795093/225375377-1d22fc8c-c18d-4bc1-aa3d-1ea9b1ffee4d.gif)
+
+In 3DSMAX select Helix, Convert to **Editable Mesh** and Detach to identical parts.
+
+![Imp043](https://user-images.githubusercontent.com/84795093/225375422-2b6ae943-01da-495b-9833-69d02bab1b39.gif)
+
+The best way to do it is by Detaching it to 3 parts from **Top View**.
+Select each part and detach it.
+
+![Imp045](https://user-images.githubusercontent.com/84795093/225375447-b89ab52c-ef05-40aa-a149-349a351fbe24.gif)
+
+Select all parts of the helix, then go to **3DSMAX -\> Menu -\> File -\> Export Selected...**
+
+Save it as **Helix.3ds**.
+
+![Imp046](https://user-images.githubusercontent.com/84795093/225375475-97f1cfd1-6f01-4556-8af7-d87637244e4e.gif)
+
+In **W3DEditor** in **3DS Import Form,** change options:
+
+Off **Top Smooth**, On **Side Smooth**. Press **Open...**
+
+![Imp047](https://user-images.githubusercontent.com/84795093/225375510-5f09d919-a336-4460-9707-95fde195c782.gif)
+
+Open **Helix.3ds** to import.
+
+![Imp048](https://user-images.githubusercontent.com/84795093/225375547-4206082d-4316-4697-b80a-742c79eee6dd.gif)
+
+A nicer result should be obtained. Uncheck **Menu -\> View -\> Show 3D Model** to hide Mesh.
+
+![Imp050](https://user-images.githubusercontent.com/84795093/225375558-578224c8-27d2-43ad-a0e6-dd76f792dc9a.gif)
+
