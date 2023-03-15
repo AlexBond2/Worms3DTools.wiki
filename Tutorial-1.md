@@ -4,7 +4,7 @@
 
 ![Tut000](https://user-images.githubusercontent.com/84795093/225183102-0bfa14ab-bc0c-4cbd-a7d0-5a141e75b150.gif)
 
-## Step 1 - **Creating a Poxel**
+## Step 1 - Creating a Poxel
 
 Open **W3DEditor v2.2** and select in **Menu -\> File -\> New map**.
 
@@ -31,7 +31,7 @@ Hold **Ctrl**and drag the poxel to any position. You should get a Copy of it.
 
 ![Tut005](https://user-images.githubusercontent.com/84795093/225183257-3cadc316-06a9-4e90-800e-d7c4e90ac361.gif)
 
-## Step 2 - **Cone**
+## Step 2 - Cone
 
 Select New Poxel and Press on **Layers Mode** in Layers Panel.
 
@@ -51,7 +51,7 @@ The rusult should be like on this image:
 
 ![Tut007](https://user-images.githubusercontent.com/84795093/225183304-e2ec4ed3-e859-404e-b9f7-36f89ecc1a8e.gif)
 
-## Step 3 - **Sphere**
+## Step 3 - Sphere
 
 Select First Poxel, and make Copy using the **Move mode Ctrl**.
 
@@ -71,7 +71,7 @@ Reduce their size holding **Shift** .
 
 ![Tut010](https://user-images.githubusercontent.com/84795093/225183478-96edaa27-f1e4-4725-9af0-beaf26b25ae6.gif)
 
-## Step 4 - **Box**
+## Step 4 - Box
 
 Copy the first poxel, holding **Ctrl** and dragging in to a new location.
 
@@ -91,7 +91,7 @@ After using Size Mode (hotkey **R**) by pressing in the center of the Transform 
 
 ![Tut012](https://user-images.githubusercontent.com/84795093/225185527-07936af4-99cb-4111-b8cc-871b14d12eb4.gif)
 
-## Step 6 - **Cone**
+## Step 6 - Cone
 
 Select the previous conoid poxel.
 
@@ -109,7 +109,7 @@ As a result, you should get what is shown in the screenshot.
 
 ![Tut013](https://user-images.githubusercontent.com/84795093/225185592-5a82f9bf-242d-4e76-aaba-ded7a9db159c.gif)
 
-## Step 7 - **Sphere**
+## Step 7 - Sphere
 
 Choosing the shape of a poxel into a sphere.
 
@@ -123,7 +123,7 @@ As a result, you should get what is shown in the screenshot.
 
 Now you know how to work with the poxels to create primary shapes.
 
-## Step 8 - **Voxels or Texture Mode**
+## Step 8 - Voxels or Texture Mode
 
 To work with voxels editor, there is a tool called **Poxel Texture**.
 
@@ -231,3 +231,102 @@ Its size should be about **6x1x6** .
 
 ![Tut026](https://user-images.githubusercontent.com/84795093/225187088-585d81fd-1c5a-40c0-a929-5bbb33d5af20.gif)
 
+## Step 13 - Height Map (High levels)
+
+For the next operation, you should turn off the textures.
+
+To do so, select **Menu -\> View -\> Textures** or hotkey **Ctrl T** .
+
+![Tut027](https://user-images.githubusercontent.com/84795093/225187642-94e8a41e-81a3-4a8f-ac17-3f1dfbbee2ea.gif)
+
+Also also hide unnecesary objects.
+
+To do so, press **Hide Parent** in the **Edit Mode** panel.
+
+![Tut028](https://user-images.githubusercontent.com/84795093/225187660-0d9fbdc6-0b7a-4541-9458-1fb0e38a50f2.gif)
+
+Go to **Height Map** panel and activate **Pick** mode.
+
+Select central point in the point grid. This point change its color to red.
+
+For re-point more then one choice, it is necessary to keep **Ctrl** pressed.
+
+Change **Smooth Radius** to **10.7** in **Height Map** panel.
+
+![Tut028_1](https://user-images.githubusercontent.com/84795093/225187679-4fdb9279-05e6-47f0-8b71-8283fbff4ca6.gif)
+
+In **Height Map** panel, find the Height value and change about **55.5** .
+
+![Tut029](https://user-images.githubusercontent.com/84795093/225187699-cf4e8ecc-fa4d-46ec-b966-a621c2e05200.gif)
+
+The hill is completed. Compare your result to the screenshot:
+
+![Tut029_1](https://user-images.githubusercontent.com/84795093/225187710-1076ce43-5867-4fda-bcba-90ae3df71d3d.gif)
+
+## Step 14 - Replacer with Hlevel
+
+This is to remove unnecessary parts of the hill, to make its bottom flat.
+
+Open **Replacer** for **Poxel02**.
+
+In Find section, write **(poxel=any)**, in Replace section, write **(hlevel=28)**.
+
+Press Replace for remove all the voxels below the Level **28**.
+
+![Tut030](https://user-images.githubusercontent.com/84795093/225187749-2ca3abb1-6834-4c27-a337-9961b85f52d5.gif)
+
+You should obtain the following:
+
+![Tut031](https://user-images.githubusercontent.com/84795093/225187768-442fcbda-92de-4952-9003-e0a4f6a76a89.gif)
+
+In **Height Map** panel, change Height value to **0** .
+
+![Tut032](https://user-images.githubusercontent.com/84795093/225187788-88fa66c7-5769-4f21-a0d1-36db5896404a.gif)
+
+## Step 15 - Texture Coordinates
+
+Activate Texture (**Ctrl T**) and look at the model top.
+
+This step is to expand the texture in order to avoid the mosaic effect.
+
+![Tut033](https://user-images.githubusercontent.com/84795093/225187848-4e435cb6-2584-4b7c-a0e2-9a1e9ce1d13f.gif)
+
+Go to **Texture Coordinates** panel.
+
+To select any cell in table, press left mouse button.
+
+In **Context Menu** select **Edit Value**.
+
+Change S\[1\] and T\[2\] cell to **0.08**.
+
+![Tut034_1](https://user-images.githubusercontent.com/84795093/225187943-844e8f14-eba6-495a-b71a-6f20e51f6a17.gif)
+
+The coordinates table should be like on this:
+
+![Tut034](https://user-images.githubusercontent.com/84795093/225187877-bd1bbf59-8b27-4c78-a20f-98b5c13f07a4.gif)
+
+The texture has been corrected.
+
+![Tut035](https://user-images.githubusercontent.com/84795093/225187959-6ddc4cd1-0109-40df-ad0b-5581fac83237.gif)
+
+## Step 16 - Grouping and Save
+
+In **Map Tree** panel select all poxels with name **Poxel01**. Keep **Ctrl** pressed to do so.
+
+Then in **Context Menu** select **Group Poxels**.
+
+![Tut036](https://user-images.githubusercontent.com/84795093/225188009-03012da9-89d4-4d95-bf11-600bc8c3bdee.gif)
+
+Turn to the Move tool (hotkey **W**) and drag the objects on the plane.
+
+![Tut037](https://user-images.githubusercontent.com/84795093/225188025-a7660195-c99e-4fd5-8a02-80ad55772fa3.gif)
+
+Finally, let's save the map on your harddisk.
+
+**Select Menu -\> File -\> Save Map As..** (hotkey **Ctrl S**).
+
+For example, Choose a folder and write the map name **001**
+
+![Tut038](https://user-images.githubusercontent.com/84795093/225188058-e352728e-6ada-48a1-914e-1038820fc62b.gif)
+
+Now you can work with W3DEditor to create your own maps.
