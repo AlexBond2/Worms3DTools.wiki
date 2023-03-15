@@ -139,3 +139,81 @@ As you can see, now the **Torus** is more similar to the original one.
 
 ![Imp025](https://user-images.githubusercontent.com/84795093/225189182-2047f92b-7e65-40e0-aee8-cf579642cf9d.gif)
 
+## Step 4 - Tube
+
+**Tube** shape has to be corrected too. It needs to do divided into 3 parts.
+
+![Imp027](https://user-images.githubusercontent.com/84795093/225190278-023eb945-73a8-4890-9b15-4d41ed79e788.gif)
+
+In 3DSMAX select **Tube**, Convert to **Editable Mesh** and Detach to identical parts.
+
+![Imp029](https://user-images.githubusercontent.com/84795093/225190295-3e28c158-3b4f-42a9-9517-6fe40e3aad4b.gif)
+
+Select all 3 parts of the **Tube** to Exports them to .3ds. **3DSMAX -\> Menu -\> File -\> Export Selected...**
+
+![Imp030](https://user-images.githubusercontent.com/84795093/225190305-8b34d8a7-b108-4513-a219-50b44497825d.gif)
+
+Save as **Tube.3ds**. Then go to **W3DEditor -\> Menu -\> File -\> Import 3ds...**
+
+Select **Tube.3ds** and watch on result.
+
+![Imp031](https://user-images.githubusercontent.com/84795093/225190327-40f7902e-49f1-4a35-b0d7-c97b255da698.gif)
+
+The results are not so good. It needs extra corection.
+
+![Imp032](https://user-images.githubusercontent.com/84795093/225190350-ec34b683-2238-4d16-95f9-6420cf6e3bc1.gif)
+
+If **Apoxelation** works badly, you should change the size of the Original Object.
+
+After **Apoxelation**, it will come back to its previous size.
+
+In **3DSMAX** use **Select and Uniform Size**, select all 3 parts of the **Tube**,
+
+Then keep **Ctrl** pressed and change Y size in **Front View**.
+
+Reduces the size ot the object to about the size shown in the screenshot:
+
+![Imp033](https://user-images.githubusercontent.com/84795093/225190459-a520cec8-372d-4d3e-95da-5146888ca1a8.gif)
+
+In the current opened window write name of the Copy: **Tube_Short**.
+
+![Imp034](https://user-images.githubusercontent.com/84795093/225190476-e8624c70-74a3-4e72-a6b8-4693baeb433d.gif)
+
+Select New and old tube parts and Export them to .3ds.
+
+**3DSMAX -\> Menu -\> File -\> Export Selected...**
+
+Save as **Tube2.3ds**.
+
+In **W3DEditor** in **3DS Import Form** change options:
+
+Off **Top Smooth**, Off **Side Smooth**. Press **Open...**
+
+![Imp035](https://user-images.githubusercontent.com/84795093/225190488-1c9b2d78-eca5-4f95-9ffa-421b434c790d.gif)
+
+You should get some strange poxels, but it's alright.
+
+![Imp036](https://user-images.githubusercontent.com/84795093/225190499-cf66dcc3-cf75-45e6-82af-7d18cf91e382.gif)
+
+In order to delete the incorrect parts go to **Map Tree Panel**, hold **Ctrl** and **Select** Tube01, Tube_p1, Tube_p2.
+
+Then in context menu press **Delete Poxels**.
+
+![Imp037](https://user-images.githubusercontent.com/84795093/225190509-597d258f-9a71-461d-82ea-c799accce3f1.gif)
+
+To get the previous shape of the Tube, you need to change the size of the poxels.
+
+Select a part of the Tube and resize it.
+
+![Imp038](https://user-images.githubusercontent.com/84795093/225190519-c108b246-ddcb-4d89-9824-e73129307e7a.gif)
+
+The new Size must be about **17** on Z Axis.
+
+![Imp039](https://user-images.githubusercontent.com/84795093/225190535-755fc747-2896-4ba0-8392-c02a936fb3e4.gif)
+
+If all steps were correctly done, you should obtain a result like this.
+
+This not a perfect Tube, but it's the most similar to the original you can make.
+
+![Imp040](https://user-images.githubusercontent.com/84795093/225190547-c2a64a49-62e3-4fb2-9903-74a1630eefeb.gif)
+
