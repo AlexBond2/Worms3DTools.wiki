@@ -1,13 +1,11 @@
 # 3D Import Tutorial
 
-### **<font size="5">Tutorial - Complex Figures</font>**
+### **Tutorial - Complex Figures**
   
 ![Imp076](https://user-images.githubusercontent.com/84795093/225184421-903e2ee5-8118-4a49-8be9-8eb835d38480.gif)
 
 
-## Step 1
-
-**Create Primitives figures**
+## Step 1 - Create Primitives figures
 
 Open **3DSMAX** to create **Primitives Objects** like on the next scheme:
 
@@ -63,9 +61,7 @@ In next steps we will solve it.
 
 ![Imp007](https://user-images.githubusercontent.com/84795093/225184570-fe3e759a-90b5-4c37-a77f-bd8bb08c2c29.gif)
 
-## Step 2
-
-**Ellips**
+## Step 2 - Ellips
 
 For clear your workplace, press in **W3DEditor v2.2 Menu -\> File -\> New Map...**
 
@@ -82,3 +78,64 @@ Now a more nice result is obtain, but not for all primitives. Only **Ellipse** i
 In next steps we will improve the rest of the Objects.
 
 ![Imp010](https://user-images.githubusercontent.com/84795093/225184623-71d828a4-3cac-4fa6-9493-e7e3ea8ff1eb.gif)
+
+## Step 3 - Torus
+
+As you can see, **Torus** in poxel shape has not a hole in middle, therefore we should divide the object into parts.
+
+![Imp012](https://user-images.githubusercontent.com/84795093/225188974-c6cebf02-1003-490d-8bc8-f7541bbe9f7b.gif)
+
+In order to do so, go to **3DSMAX**, select **Torus** and **Convert** to **Editable Mesh**, in **Modify Panel.**
+
+![Imp013](https://user-images.githubusercontent.com/84795093/225188995-068559a6-f50d-44b9-af6f-3957f7043a1b.gif)
+
+For making a division, use polygon method.
+
+![Imp014](https://user-images.githubusercontent.com/84795093/225189006-a3be4834-634d-4fc7-b0b7-05b9a4a8bd18.gif)
+
+To be able to select an object, choose a way to **Circular Selection Region**.
+
+![Imp015](https://user-images.githubusercontent.com/84795093/225189014-65c55e19-6138-43e7-a299-f96aeefe23e6.gif)
+
+We must divide **torus** into 3 parts. Go to **Top View** and select polygons as it's shown on the screenshot:
+
+![Imp016](https://user-images.githubusercontent.com/84795093/225189031-46ff7d67-2592-4c2a-96c2-1a365af97f55.gif)
+
+Disconnecting the selected part, click the **Edit Geometry -\> Detach**
+
+![Imp017](https://user-images.githubusercontent.com/84795093/225189046-141e0d89-645e-43c0-b95a-a3eabf758fd0.gif)
+
+Named the object as **Torus_p1** and press **OK.**
+
+![Imp018](https://user-images.githubusercontent.com/84795093/225189065-5e3eee7c-835e-4358-9f63-3bbfa6b483ba.gif)
+
+The next part requeires selecting a similar method.
+
+![Imp019](https://user-images.githubusercontent.com/84795093/225189072-2873f9d6-56de-470a-94b7-8f52d7302b44.gif)
+
+Try to separate identical fragments.
+
+![Imp020](https://user-images.githubusercontent.com/84795093/225189080-86bcd5ac-b13f-4669-9206-5cf7170850f5.gif)
+
+Name the second part as **Torus_p2** and press **OK.**
+
+![Imp021](https://user-images.githubusercontent.com/84795093/225189099-9095edaf-d08b-4c9a-ae47-646c9c97f5f0.gif)
+
+Select all 3 parts of **Torus** to export them to .3ds.
+
+![Imp022](https://user-images.githubusercontent.com/84795093/225189117-e2332b09-a26e-46b1-9387-d5abbf79f77b.gif)
+
+**3DSMAX -\> Menu -\> File -\> Export Selected...**
+
+![Imp023](https://user-images.githubusercontent.com/84795093/225189149-8e97e5b4-d88a-47f1-8e8b-55ac69789512.gif)
+
+Save as **Torus.3ds.** Then, go to **W3DEditor -\>Menu -\> File -\> Import 3ds...**
+
+Select **Torus.3ds** and watch the results:
+
+![Imp024](https://user-images.githubusercontent.com/84795093/225189164-6fc05f05-1496-40e6-ba16-69d3d676e9d2.gif)
+
+As you can see, now the **Torus** is more similar to the original one.
+
+![Imp025](https://user-images.githubusercontent.com/84795093/225189182-2047f92b-7e65-40e0-aee8-cf579642cf9d.gif)
+
