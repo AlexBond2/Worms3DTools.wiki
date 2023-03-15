@@ -18,4 +18,4 @@ For other resource next tools:
 
 **All of this collected in one pack!!!**
 
-[**Link on ToolPack v.2.0**](http://yadi.sk/d/QJHFHCVn6SffA)
+[**Link on ToolPack v.2.0**](https://github.com/AlexBond2/Worms3DTools/releases/tag/v2013.7.3)
