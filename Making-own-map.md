@@ -17,8 +17,8 @@ To create your own maps should be located following tools:
 
 ## Tutorials
 
--   [W3DEditor v2.2 - Tutorial 1](Tutorial_1 "wikilink")
--   [W3DEditor v2.2 - Tutorial 2](Tutorial_2 "wikilink")
+-   [W3DEditor v2.2 - Tutorial 1](Tutorial-1)
+-   [W3DEditor v2.2 - Tutorial 2](Tutorial-2)
 
 ## Video Tutorials
 
