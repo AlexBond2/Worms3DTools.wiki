@@ -332,3 +332,30 @@ Turn off **Hide Patent** and then watch your full **Teapot**.
 
 ![Imp068](https://user-images.githubusercontent.com/84795093/225377243-d4bf1f41-c301-47cd-bafa-c1ce6d6fbd2e.gif)
 
+## Step 7 - Coloring
+
+In order to have a good view and learn about Color mode, you need to paint your objects.
+
+![Imp070](https://user-images.githubusercontent.com/84795093/225378830-2fde7386-40bb-4a64-ad81-773ec074fe4f.gif)
+
+The best way to paint many pieces of one figure in a single color is by applying the **Replacer**.
+
+Beforehand, it is necessary to paint a piece in the desired color, and then you have to copy the ID of the poxel.
+
+![Imp071](https://user-images.githubusercontent.com/84795093/225378875-79c13b80-20d4-463e-bb73-ff4958a5463f.gif)
+
+Then, select the root object, and through Replacer, apply color to all pieces.
+
+![Imp072](https://user-images.githubusercontent.com/84795093/225378912-615673bd-2aed-4c0e-b275-69c03ec46b64.gif)
+
+If you don't have proper results you should **Update** the model, Save it and Open it again or simply apply textures.
+
+![Imp074](https://user-images.githubusercontent.com/84795093/225378926-b1cc4347-5c71-4640-bbc3-f3061e0f8d69.gif)
+
+Paint the other objects in a similar way.
+
+![Imp076](https://user-images.githubusercontent.com/84795093/225184421-903e2ee5-8118-4a49-8be9-8eb835d38480.gif)
+
+When you obtain results similar to those in the screenshot you can save your map as **ComplexForm.xom**.
+
+Now you can work in 3DImport of W3DEditor to create comlex objects.
