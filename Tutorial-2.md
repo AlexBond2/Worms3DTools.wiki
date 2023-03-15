@@ -252,3 +252,83 @@ A nicer result should be obtained. Uncheck **Menu -\> View -\> Show 3D Model** t
 
 ![Imp050](https://user-images.githubusercontent.com/84795093/225375558-578224c8-27d2-43ad-a0e6-dd76f792dc9a.gif)
 
+## Step 6 - Teapot
+
+A Teapot it a complex model, that's why it should be divided into simple objects.
+
+![Imp052](https://user-images.githubusercontent.com/84795093/225376851-7b38a3c9-69c0-4a85-aadf-7d4e04311d99.gif)
+
+Go to **3DSMAX**, select **Teapot** and **Convert** to **Editable Mesh**, in **Modify Panel.**
+
+For the division, you have to use **Element** method.
+
+![Imp053](https://user-images.githubusercontent.com/84795093/225376878-a4e29226-8578-4f5c-ae72-08269c33d914.gif)
+
+Select the center of the teapot, as shown in screenshot, and Press **Detach**
+
+![Imp054](https://user-images.githubusercontent.com/84795093/225376901-3450914e-61aa-47e3-9117-be9a3cf35bcd.gif)
+
+Save part as **Teapot_01**.
+
+![Imp055](https://user-images.githubusercontent.com/84795093/225376931-43c5256e-efde-4a5f-93af-5c0f437d42cd.gif)
+
+Change select to **Polygon** mode.
+
+And selects the lower part of the handle **Teapot** . Detach that part.
+
+![Imp056](https://user-images.githubusercontent.com/84795093/225376951-9976b58f-ad0d-49b2-b94c-9fbab40ffdc8.gif)
+
+Again change select to **Element** Mode. And select the lid **Teapot**.
+
+Press Detach and named as **Teapot_Top**. Also check **Detach As Clone** and press **OK**.
+
+![Imp057](https://user-images.githubusercontent.com/84795093/225376983-0b72eaba-fb92-4b4c-a70a-99408ee29358.gif)
+
+Select **Teapot_Top** and use **Select and Uniform Size** change size.
+
+This must be done to obrtain the desired shape of future caps, so we need to enlarge it on the Y axis.
+
+![Imp058](https://user-images.githubusercontent.com/84795093/225377025-c3935738-caed-49bb-bc6d-6c61c72d298b.gif)
+
+The next part to change is the **Center** of the **Teapot**, also change its size on the Y axis, don't forget to hold **Ctrl** to make a copy of this part.
+
+Save the copy as **Teapot_cen**.
+
+![Imp059](https://user-images.githubusercontent.com/84795093/225377057-b5357305-b745-468b-8ed5-49c93dfb95fc.gif)
+
+When all parts are made, select them and export.
+
+![Imp060](https://user-images.githubusercontent.com/84795093/225377085-5f2a82be-5a97-4183-8ce4-c64f648f85e9.gif)
+
+Save as **Teapot.3ds** from **3DSMAX -\> Menu -\> File -\> Export Selected...**
+
+![Imp061](https://user-images.githubusercontent.com/84795093/225377114-e4098277-231f-4e8c-b563-87dd6ebdd9dd.gif)
+
+Then go to **W3DEditor -\> Menu -\> File -\> Import 3ds...** And open **Teapot.3ds**
+
+In order to get a better view, select **Teapot_cen** in the **Map Treee** and press **Edit Mode Panel -\> Hide Parent**
+
+Changing the size of Y in such a way as to align it with the grid 3D model.
+
+![Imp064](https://user-images.githubusercontent.com/84795093/225377144-d08c340b-0054-40bb-a356-b4d62d7c17fd.gif)
+
+Its size should be about **15x6x15**
+
+![Imp063](https://user-images.githubusercontent.com/84795093/225377157-1de0d126-74d8-4102-aab3-fac2bc6733e4.gif)
+
+Next part for change is **Teapot_Top**.
+
+Change size to obtain the desired shape. It should be about **10x1x10**
+
+![Imp066](https://user-images.githubusercontent.com/84795093/225377182-923c101e-02a2-4105-9275-a6691e7f045f.gif)
+
+Remove unnecessary parts (old center and old caps)
+
+Clear the view of the mesh press **Menu -\> View -\> Show 3D Model**
+
+![Imp067](https://user-images.githubusercontent.com/84795093/225377213-8e4de35c-5216-47b0-8b24-fbda84ed1af9.gif)
+
+Turn off **Hide Patent** and then watch your full **Teapot**.
+
+![Imp068](https://user-images.githubusercontent.com/84795093/225377243-d4bf1f41-c301-47cd-bafa-c1ce6d6fbd2e.gif)
+
