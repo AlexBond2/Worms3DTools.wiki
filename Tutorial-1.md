@@ -143,3 +143,91 @@ Using Zero textures (to remove them) delete 4 pieces in the center of each size 
 
 ![Tut016](https://user-images.githubusercontent.com/84795093/225185708-5ffa4afa-c96c-42e0-bd84-8cf78b657428.gif)
 
+## Step 9 - Texture Loading
+
+Select **Textures panel** . Press **Texture View**.
+
+Open the window and click on the button **Load Texture Dir**.
+
+Look for a folder in **data/Bundles**.
+
+When you find the right folder, the **OK button** will become active. Click it.
+
+Close the **Texture View** window.
+
+Next step: You need a list of textures.
+
+Click **Open Textures** and select folder **ThemePirate** to open the texture list - **ThemePirate.txt**.
+
+Then the **Load Texture**button becomes active, click on it to put the selected texture on your poxels.
+
+As a result, you should get the same picture as the one the screenshot.
+
+![Tut017](https://user-images.githubusercontent.com/84795093/225186789-44ab408b-e5db-437f-8ded-bd25ad7a2f8c.gif)
+
+## Step 10 - Applying Textures
+
+Now you need to choose a texture for the poxels.
+
+To do this, click on **Show Boxs** in Textures panel.
+
+Remember the number of the texture you want to apply, for example, the white box has the number **6** .
+
+![Tut018](https://user-images.githubusercontent.com/84795093/225186841-ed30f4c7-0bd4-4c95-acaf-3c9f5adbd3a0.gif)
+
+To apply textures use **Replacer** tool.
+
+Select **Root** and open the context menu.
+
+![Tut019](https://user-images.githubusercontent.com/84795093/225186860-453fb63f-995a-40d1-b054-9c6d40e857d7.gif)
+
+To change the texture, the command **(texture=n\>\>m).**
+
+Example: Find section **(poxel=any)**, Replace section **(texture=1\>\> 6)**.
+
+This means that all the textures found will be replaced from 1 to 6 (the white texture). Click Replace.
+
+![Tut020](https://user-images.githubusercontent.com/84795093/225186881-47225eda-6bc0-4d7d-8191-7379d06b4705.gif)
+
+## Step 11 - Putting a Texture
+
+For example, find the texture of gold in the **Show Box** window.
+
+It's the no. **25**.
+
+![Tut021](https://user-images.githubusercontent.com/84795093/225186924-6cf29dc4-2636-432f-9a46-8db637b56c2c.gif)
+
+Now return to the panel **Poxel Texture** and in the upper left blank, select **25** , the window should show this texture.
+
+Click on the **Fill Mode (**hotkey **M)** button.
+
+![Tut022](https://user-images.githubusercontent.com/84795093/225186958-29c5bbc7-037d-4356-bb8b-1c605c6e87c9.gif)
+
+Select all the central voxels in the last edited poxel.
+
+![Tut023_1](https://user-images.githubusercontent.com/84795093/225186977-4082b90c-71cc-4192-b22f-7aa05a549541.gif)
+
+You should obtain the following:
+
+![Tut023](https://user-images.githubusercontent.com/84795093/225186983-a082788d-1e6f-4dbc-bc54-f6afa84a0d90.gif)
+
+## Step 12 - Making a plain
+
+Make a New Poxel, selecting **Add Poxel** in the Context Menu from **Edit Tree**.
+
+Go to **Poxel Size** Panel and put the fallowing size for poxel:**12x2x12** and texture **34**. Press Apply.
+
+![Tut024](https://user-images.githubusercontent.com/84795093/225187032-faa9a2d9-3d96-4d05-a34e-e38af24d819d.gif)
+
+You must have a poxel named **Poxel02**, like on image:
+
+![Tut025](https://user-images.githubusercontent.com/84795093/225187064-a0e60255-da87-4f59-bcb5-e63cbb8856cc.gif)
+
+Now resize it with **Size Mode** (hotkey **R**).
+
+Change size in Axis X and Z using **Proportional Scale** with two axis. Keep **Shift** and move the mouse to do so.
+
+Its size should be about **6x1x6** .
+
+![Tut026](https://user-images.githubusercontent.com/84795093/225187088-585d81fd-1c5a-40c0-a929-5bbb33d5af20.gif)
+
