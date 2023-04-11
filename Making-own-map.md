@@ -20,22 +20,6 @@ To create your own maps should be located following tools:
 -   [W3DEditor v2.2 - Tutorial 1](Tutorial-1)
 -   [W3DEditor v2.2 - Tutorial 2](Tutorial-2)
 
-## Video Tutorials
-
-The most obvious learning establish their video maps are examples:
-
--   [Video Tutorial as Make Map in W3DEditor v1.0](http://worms3d-portal.com/portal.php?topic_id=523) - First Example, Import Objects, Make Land, Save map
--   [Video Tutorial 2 as Add Map](http://worms3d-portal.com/portal.php?topic_id=526) - Add Map in game from ScriptsEdit.
--   [Video Tutorial Change Textures](http://worms3d-portal.com/portal.php?topic_id=558) - Change textures and texture list.
--   [Video W3DEditor v1.8 Preview Copy Modes](http://worms3d-portal.com/portal.php?topic_id=770) - Fast copy by mouse.
--   [Video W3DEditor v2.0 Preview](http://worms3d-portal.com/portal.php?topic_id=776) - Change Layers and show the capacity of editor.
--   [W3DEditor Tutorial 1: Poxels](http://www.youtube.com/watch?v=_bEg7XpU0Xk) - W3DEditor Tutorial 1: Poxels
--   [W3DEditor Tutorial 2: Objects](http://www.youtube.com/watch?v=ltfpG4kC16I) - W3DEditor Tutorial 2: Objects
--   [W3DEditor Tutorial 3: Textures](http://www.youtube.com/watch?v=ob7xtUCdoGU) - W3DEditor Tutorial 3: Textures
--   [W3DEditor Tutorial 4: Script](http://www.youtube.com/watch?v=nk_7u5poc04) - W3DEditor Tutorial 4: Script
--   [W3DEditor Tutorial 5: Playing](http://www.youtube.com/watch?v=0ROKlGX4QQw) - W3DEditor Tutorial 5: Playing
--   [W3DEditor Tutorial 6: Emitters](http://www.youtube.com/watch?v=tpnSn4IH4-0) - W3DEditor Tutorial 6: Emitters
-
 ## Worms 4
 
 How Add Map in Worms 4 list:
